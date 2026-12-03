@@ -18,3 +18,6 @@ Apps web de Aurexia Labs publicadas con GitHub Pages (dominio en `CNAME`).
 | reverse-engineer-anything (REA) | entender un sistema, app o binario existente |
 | aurexia-init | preparar un proyecto o repo nuevo (`/init`) |
 | crea-app | crear una app nueva de principio a fin (`/crea-app`) |
+| frontend-design | diseño de interfaces con criterio, sin aspecto de plantilla |
+| 21st-ui | componentes React/Tailwind de 21st.dev (necesita el 21st MCP y su API key) |
+| neon / neon-postgres / neon-auth | base de datos Postgres, ramas y login con Neon |
